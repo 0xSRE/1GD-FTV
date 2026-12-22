@@ -42,6 +42,12 @@ Applications with the 1GD: Hilux (8th gen), Fortuner (2nd gen), Land Cruiser Pra
 
 Never use Dexron or T-IV fluid in a WS transmission.
 
+## ATF thermal degradation monitoring
+
+The TCM keeps an **ATF Thermal Degradation Estimate**: a counter, not a fluid measurement, worked out from mileage, run time, load and temperature history. It runs from 0 to 65,535. Owners treat 50,000 as the point where the fluid is due, then reset the estimate with a scan tool after replacing 50% or more of the fluid. [Community]
+
+The counter can be read live on a ScanGauge X-Gauge or an OBD app such as Torque Pro using custom PIDs. These PIDs have been compiled for the 1GD Prado 150 (AC60F), and **PIDs are available on request**.
+
 ## Behaviour and common complaints
 
 - **Durable.** Major internal failures are uncommon in stock vehicles.
