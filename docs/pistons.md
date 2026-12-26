@@ -1,6 +1,6 @@
 # Pistons
 
-Toyota revised the 1GD-FTV pistons and piston rings as part of the **2020 engine update** (the 150 kW / 500 Nm version). The engine code stayed the same, so "1GD-FTV" alone doesn't tell you which piston an engine has.
+Toyota upgraded the 1GD-FTV pistons and piston rings as part of the **2020 power upgrade**, which took the engine from 130 kW / 450 Nm to 150 kW / 500 Nm (automatic). The engine code stayed the same, so "1GD-FTV" alone doesn't tell you which piston an engine has.
 
 ## What changed
 
@@ -12,7 +12,15 @@ Toyota revised the 1GD-FTV pistons and piston rings as part of the **2020 engine
 | Piston oil jets | Single-stage oil pump | Two-stage pump; the jets run in high-pressure mode | [Spec sheet]: Toyota-Club |
 | Compression ratio | 15.6 : 1 | 15.6 : 1 (no change listed) | [Spec sheet] |
 
-Toyota describes these as efficiency measures: less friction and lower cooling losses. None of the sources below says the pistons were changed to fix a failure.
+## Why it changed
+
+The new pistons came in with the hardware for the extra power:
+
+- **Power and torque:** WhichCar lists the pistons, block and turbocharger as all contributing to the 20 kW / 50 Nm gain.
+- **Supporting hardware:** the same update brought a larger turbo, rail pressure up to 250 MPa and a more rigid cylinder block. Drive says the block was stiffened for the higher engine performance.
+- **Efficiency:** Toyota UK says the piston, ring and combustion chamber changes also reduce friction and cooling losses.
+
+Toyota's public material doesn't say the piston itself is stronger or give it a load rating.
 
 ## When it changed
 
