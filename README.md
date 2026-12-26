@@ -9,6 +9,7 @@ The focus is operating limits an owner can watch on a gauge or OBD scanner: **oi
 | Doc | What's in it |
 |---|---|
 | [docs/specifications.md](docs/specifications.md) | Core engine specs, power and torque by variant, hardware |
+| [docs/pistons.md](docs/pistons.md) | Piston and ring changes in the 2020 update, and what is still unconfirmed |
 | [docs/oil-pressure.md](docs/oil-pressure.md) | Oil pressure expectations, oil spec and capacity, what to do about low readings |
 | [docs/egt.md](docs/egt.md) | EGT sensor locations, DPF regeneration temps, safe EGT guidance for towing and modified engines |
 | [docs/known-issues.md](docs/known-issues.md) | Common faults, DTCs and Toyota TSBs |
