@@ -14,6 +14,7 @@
 | Intercooler | Front-mount air-to-air (water intercooler optional on 2020 update) | [Spec sheet] |
 | Cam drive | Two-stage roller timing chain with hydraulic ratchet tensioners | [Spec sheet] |
 | Balance shafts | Prado and Hiace from launch; Hilux from the 2020 update | [Spec sheet] |
+| Pistons | Aluminium. New shape and DLC-coated rings on the 2020 update (see [pistons.md](pistons.md)) | [Factory] / [Spec sheet] |
 | Oil pump | Trochoid, gear-driven from crank. Two-stage (variable) pump with oil switching valve on the 2020 update | [Spec sheet] |
 | Engine weight | About 270–300 kg with fluids | [Spec sheet] |
 
