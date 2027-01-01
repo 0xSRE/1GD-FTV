@@ -68,3 +68,34 @@ Each report lists what was reported, what can be seen in the evidence, and which
 - Stop driving if the temperature gauge is high. Check the coolant level only when the engine is cold.
 
 **Outcome:** Waiting on dealer diagnosis. Add the DTCs and the fix here when known.
+
+---
+
+## FR-003: 2021 Prado GXL, overheated on a mild hill with the coolant reservoir almost empty
+
+| | |
+|---|---|
+| Recorded | 2027-01-01 (posted about 3 hours earlier, overheated the same day) |
+| Source | Post in a Facebook Prado owners group, screenshot |
+| Vehicle | 2021 Land Cruiser Prado GXL (150 series), 150 kW diesel (1GD-FTV) |
+| Odometer | Not stated |
+| History | Bought about 12 months ago. Serviced at Toyota before that, by a private mechanic since |
+| Warranty | Expired November 2026, according to the owner |
+| Tag | [Unverified] |
+
+**Report**
+- The engine overheated going up a mild hill. The vehicle was not towing.
+- The owner pulled over straight away and found the coolant reservoir "basically empty".
+- A couple of weeks earlier it had started roughly, with some coughing. There were no other problems in between.
+- The owner suspects a cracked EGR cooler after reading similar posts in the group.
+- The plan was to top up with Toyota long life coolant and drive to a dealer.
+- The owner hopes Toyota will repair it as goodwill, because the warranty has only just ended.
+
+**Notes**
+- Coolant loss plus an earlier rough start fits an internal EGR cooler leak (TSB EG-00635T-TME, see [known issues](../docs/known-issues.md)). Coolant that seeps into the intake while the engine is parked can cause a rough start. This is not confirmed.
+- Other causes to rule out: an external leak (hoses, radiator, water pump), the radiator cap, and the head gasket or a cracked head. The overheating itself could also have damaged the head gasket.
+- Useful checks: a cooling system pressure test, a pressure test of the EGR cooler, and a combustion gas test of the coolant.
+- Topping up and driving is a risk if the leak is internal, because coolant can enter the cylinders. A tow is safer until the leak is found.
+- Check the coolant level regularly, with the engine cold. A level that keeps dropping with no visible leak is an early warning.
+
+**Outcome:** Waiting on diagnosis. Add the cause, the fix and Toyota's goodwill decision here when known.
